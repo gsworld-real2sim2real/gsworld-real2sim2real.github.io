@@ -1,0 +1,592 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation</title>
+
+    <!-- Fonts - combined Google Fonts request -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro|Material+Icons">
+    
+    <!-- CSS Dependencies -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.1/css/bulma.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css">
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <!-- Favicon -->
+    <link rel="icon" href="resources/images/icon.png">
+    
+    <!-- JavaScript Dependencies -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/js/all.min.js"></script>
+    <script defer src="static/js/bulma-carousel.min.js"></script>
+    <script defer src="static/js/bulma-slider.min.js"></script>
+    <script defer src="static/js/index.js"></script>
+
+</head>
+
+
+<style>
+    .hero-title-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1rem;
+    }
+    
+    .publication-title {
+        font-size: 2.5rem; /* Explicit size instead of is-1 */
+        line-height: 1.2;
+        margin: 0;
+        padding: 0;
+        text-align: center;
+        font-display: swap; /* Ensure text remains visible during webfont load */
+    }
+
+    .logo-video {
+        width: 100px;
+        height: 100px;
+        contain: strict; /* Optimize rendering */
+        content-visibility: auto; /* Defer off-screen content */
+    }
+
+    .section {
+        margin-bottom: -30px;
+        /* Adjust this value as needed to reduce the space */
+    }
+
+    .expandable-card .card-text-container {
+        max-height: 200px;
+        overflow-y: hidden;
+        position: relative;
+    }
+
+    .expandable-card.expanded .card-text-container {
+        max-height: none;
+    }
+
+    .expand-btn {
+        position: relative;
+        display: none;
+        background-color: rgba(255, 255, 255, 0.8);
+        /* margin-top: -20px; */
+        /* justify-content: center; */
+        color: #510c75;
+        border-color: transparent;
+    }
+
+    .expand-btn:hover {
+        background-color: rgba(200, 200, 200, 0.8);
+        text-decoration: none;
+        border-color: transparent;
+        color: #510c75;
+    }
+
+    .expand-btn:focus {
+        outline: none;
+        text-decoration: none;
+    }
+
+    .expandable-card:not(.expanded) .card-text-container:after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        height: 90px;
+        background: linear-gradient(rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 1));
+    }
+
+    .expandable-card:not(.expanded) .expand-btn {
+        margin-top: -40px;
+    }
+
+    .card-body {
+        padding-bottom: 5px;
+    }
+
+    .vertical-flex-layout {
+        justify-content: center;
+        align-items: center;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .figure-img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .adjustable-font-size {
+        font-size: calc(0.5rem + 2vw);
+    }
+
+    .chat-history {
+        flex-grow: 1;
+        overflow-y: auto;
+        /* overflow-x: hidden; */
+        padding: 5px;
+        border-bottom: 1px solid #ccc;
+        margin-bottom: 10px;
+    }
+
+    #gradio pre {
+        background-color: transparent;
+    }
+
+    .hero-body {
+        padding-bottom: 0rem;
+        /* Adjust this value as needed */
+    }
+
+  .rss_text {
+  color: #333;
+  letter-spacing: 0;
+  margin-top: -10px;
+  font-size: 25px;
+  font-weight: 1000;
+}
+
+</style>
+
+<body>
+    <!-- Optimized hero section -->
+    <section class="hero">
+        <div class="hero-body">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered">
+                    <div class="column has-text-centered">
+                        <h1 class="title is-1 publication-title">GSWorld: Closed-Loop Photo-Realistic Simulation Suite for Robotic Manipulation</h1>
+                            
+                            <span class="rss_text">
+                                In Submission.
+                            </span>
+
+                        <div class="is-size-5 publication-authors">
+                            <!-- First Group of 4 Authors -->
+                            <div class="author-group">
+                                <span class="author-block">
+                                    Anonymous Author(s).
+                                </span>
+                            </div>
+
+                        </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="padding-top: 0.5rem; padding-bottom: 4rem;">
+        <div class="container is-max-desktop">
+            <div class="columns is-centered has-text-centered">
+                <div class="column">
+                    <div style="position:relative;padding-top:56.25%;">
+                        <iframe src="https://www.youtube.com/embed/lBnyGjO7miE"
+                            allowfullscreen style="position:absolute;top:0;left:0;width:100%;height:100%;">
+                        </iframe>
+                    </div>
+                    <div style="margin-top: 0.5rem;">
+                        <h3 class="title is-5" style="margin-bottom: 0.75rem;">TL;DR</h3>
+                        <p class="has-text-justified" style="font-weight: 600; font-size: 0.95rem;">
+                            GSWorld is a photo-realistic simulator with 3DGS to reduce sim2real visual gap, with diverse downstream applications.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" style="background-color:#efeff081">
+        <div class="container is-max-desktop">
+            <!-- Abstract. -->
+            <div class="columns is-centered has-text-centered">
+                <div class="column is-six-fifths">
+                    <h2 class="title is-3">🔥 Highlights</h2>
+                    <div class="content has-text-justified">
+                        <ol type="1">
+
+                            <li><b>A solid real-to-sim-to-real pipeline</b>. Our robust real-to-sim-to-real pipeline accurately 
+                                aligns the simulation with the real environment, enabling a wide range of subsequent applications.</li>
+
+                            <li><b>Simulation Data Collection and Visual Imitation Learning (IL)</b>. GSWorld supports multiple sim data collection methods, 
+                                e.g., motion planning, teleoperation. IL policies trained with GSWorld data can be directly deployed to the reconstructed real-world scenes.</li>
+
+                            <li><b>Visual RL</b>. GSWorld is designed to utilize parallel environments in the simulation to train RL policies. 
+                                We provide an analysis to show that GSWorld reduces RL sim2real visual gaps. </li>
+
+                            <li><b>Closed-loop DAgger Learning with Visual Benchmarking</b>. GSWorld shows reliable policy evaluation results in correlation with real-world deployments, 
+                                contributing to using DAgger to iteratively improve real-world policies.
+
+                                <br>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="section">
+    <div class="columns is-centered has-text-centered">
+        <div class="column is-six-fifths">
+            <h2 class="title is-3">
+                <img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                GSWorld Generated Simulation Data
+            </h2>
+        </div>
+    </div>
+
+    <div class="container is-max-desktop" style="max-width: 1200px;">
+        <div class="columns is-centered">
+            <div class="column is-full-width">
+                <div class="content">
+
+                    <div class="row g-1">
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/align_right_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/align_wrist_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/stack_right_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/stack_wrist_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/pnp_right_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/pnp_wrist_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/pour_right_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/fr3/pour_wrist_cam_compatible.mp4" width="100%"></video>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+            </div>
+            </div>
+
+    <div class="container is-max-desktop" style="max-width: 1200px;">
+        <div class="columns is-centered">
+            <div class="column is-full-width">
+                <div class="content">
+
+                    <div class="row g-1">
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/right_cam_align_qt.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/wrist_cam_align_qt.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/right_cam_spoon_qt.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/wrist_cam_spoon_qt.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/right_cam_banana_qt.mp4" width="100%"></video>
+                        </div>
+                        <div class="col px-1">
+                            <video playsinline autoplay loop muted controls src="resources/videos/gsworld_sim_data/xarm6/wrist_cam_banana_qt.mp4" width="100%"></video>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+            </div>
+            </div>
+</section>
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3">
+                    <img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    Zero-shot Sim2real Imitation
+                </h2>
+            </div>
+        </div>
+        <div class="container is-max-desktop" style="max-width: 1200px;">
+            <div class="columns is-centered">
+                <div class="column is-full-width">
+                    <div class="content">
+    
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+                        </div>
+                </div>
+                </div>
+                </div>
+    </section>
+    
+
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3">
+                    <img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    DAgger & Zero-shot Sim2real Policy Learning
+                </h2>
+            </div>
+        </div>
+
+        <div class="container is-max-desktop" style="max-width: 1200px;">
+            <div class="columns is-centered">
+                <div class="column is-full-width">
+                    <div class="content">
+    
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/fr3_sim2real/act_tfs_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/fr3_sim2real/act_tfs_stack.mp4" width="100%"></video>
+                            </div>
+                        </div>
+
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/fr3_sim2real/act_tfs_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real/act_dagger_pnp.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/fr3_sim2real/act_tfs_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3">
+                    <img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    DAgger & Real2sim2real Policy Learning
+                </h2>
+            </div>
+        </div>
+
+        <div class="container is-max-desktop" style="max-width: 1200px;">
+            <div class="columns is-centered">
+                <div class="column is-full-width">
+                    <div class="content">
+    
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/align_dagger_3x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/align_3x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/spoon_dagger_3x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/spoon_1x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/banana_dagger_2x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/closed_loop_dagger/xarm6_real2sim2real/banana_3x.mp4" width="100%"></video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3"><img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    Visual Benchmarking</h2>
+            </div>
+        </div>
+
+        <div class="container is-max-desktop" style="max-width: 1200px;">
+            <div class="columns is-centered">
+                <div class="column is-full-width">
+                    <div class="content">
+    
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_bench_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_bench_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_bench_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_bench_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/act/act_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_bench_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_bench_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_bench_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_bench_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_arrange.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_stack.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_pour.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/visual_benchmarking/pi0/pi0_pnp.mp4" width="100%"></video>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3"><img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    Virtual Teleoperation for Data Collection</h2>
+            </div>
+        </div>
+
+        <div class="container is-max-desktop has-text-centered">
+        <video src="resources/videos/virtual_teleop/r1_teleop_6x.mp4" width="900" autoplay muted loop controls style="border-radius:10px;"></video>
+        </div>
+
+    </section>
+
+
+    <section class="section">
+        <div class="columns is-centered has-text-centered">
+            <div class="column is-six-fifths">
+                <h2 class="title is-3"><img src="resources/images/icon.png" width="40" style="vertical-align: bottom;">
+                    Sim2real Visual RL</h2>
+            </div>
+        </div>
+
+        <div class="container is-max-desktop" style="max-width: 1200px;">
+            <div class="columns is-centered">
+                <div class="column is-full-width">
+                    <div class="content">
+    
+                        <div class="row g-1">
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real_vrl/spoon_sac_gsworld_3x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real_vrl/spoon_sac_maniskill_3x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real_vrl/banana_sac_gsworld_4x.mp4" width="100%"></video>
+                            </div>
+                            <div class="col px-1">
+                                <video playsinline autoplay loop muted controls src="resources/videos/zero_shot_sim2real_vrl/banana_sac_maniskill_3x.mp4" width="100%"></video>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <style>
+        #BibTeX {
+            margin-bottom: -80px;
+        }
+
+        #Acknowledgement {
+            margin-top: -80px;
+        }
+    </style>
+
+
+
+    <!-- </div> -->
+
+</body>
+
+</html>
